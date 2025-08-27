@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="four">
+                <img src="./image 2.png" alt="">
+                <div class="nav_left">
+                    <img src="Vector.png" alt="">
+                    <h2>O'zb</h2>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="card">
+                <div class="card__nav">
+                    <div class="card__nav_left">
+                        <img src="./image 2.png" alt="">
+                    </div>
+                    <div class="card__nav_right">
+                        <p>Offerta imzolash</p>
+                        <img src="./Vector (1).png" alt="">
+                    </div>
+                </div>
+                <h1 class="one">Spacega xush kelibsiz</h1>
+                <div class="big">
+                    <div class="normal">
+                        <p>O'quvchiman</p>
+                    </div>
+                    <div class="small">
+                        <p>Ota-onaman</p>
+                    </div>
+                </div>
+                <form onsubmit="event.preventDefault()">
+                    <input id="login" type="text" placeholder="Modme Id or Phone number">
+
+                    <div class="password">
+                        <input id="password" type="password" placeholder="Password">
+                        <img onclick="changeEye()" src="./Eye.svg" alt="">
+                    </div>
+
+
+                    <p class="two">Qr code orqali kirish</p>
+                    <div class="buton">
+                        <button onclick="checkPassword()" id="one">Подтведить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
